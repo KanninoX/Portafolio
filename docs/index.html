@@ -3,451 +3,272 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ramón Osorio — Remuneraciones &amp; Desarrollo</title>
-<meta name="description" content="Ramón Osorio: Encargado de Remuneraciones en la industria salmonera y estudiante de Ingeniería en Informática. Automatización de procesos de RR.HH. con Apps Script, Python y SQL.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23F5F5F7'/%3E%3Ctext x='50' y='68' font-size='56' font-family='monospace' fill='%230071E3' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<title>Ramón Osorio — Remuneraciones y desarrollo</title>
+<meta name="description" content="Ramón Osorio: 15 años de remuneraciones en la industria salmonera y las herramientas que construye para automatizarlas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232B34F0'/%3E%3Ctext x='50' y='70' font-size='58' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<a href="#contenido" class="skip-link">Saltar al contenido principal</a>
-
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#inicio" class="nav-brand">Ramón Osorio<span class="nav-brand-dot">.</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#stack">Stack</a>
-      <a href="#experiencia">Experiencia</a>
-      <a href="#formacion">Formación</a>
-      <a href="assets/cv/cv-ramon-osorio.pdf" download class="nav-cta">Descargar CV</a>
-    </nav>
-  </div>
+<header class="bar" id="bar">
+  <a href="#inicio" class="marca">Ramón Osorio</a>
+  <nav class="menu" id="menu">
+    <a href="#oficio">Perfil</a>
+    <a href="#trabajo">Proyectos</a>
+    <a href="#ruta">Trayectoria</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="cta" href="assets/cv/cv-ramon-osorio.pdf" download>Descargar CV</a>
 </header>
 
-<main id="contenido">
+<main>
 
-  <!-- HERO -->
-  <section class="hero" id="inicio">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <img src="assets/img/ramon-osorio.jpg" alt="Ramón Osorio" class="hero-avatar reveal">
-        <p class="eyebrow">// 00 — remuneraciones + código</p>
-        <h1>Hola, soy<br><span class="hero-name">Ramón Osorio</span></h1>
-        <p class="hero-sub">
-          Encargado de Remuneraciones en la industria salmonera, con 15+ años calculando liquidaciones,
-          finiquitos y cotizaciones. Hoy estoy aprendiendo a programar las herramientas que antes pedía
-          por correo — segundo año de Ingeniería en Informática, DUOC UC.
+<section class="hero" id="inicio">
+  <div class="w">
+    <span class="estado"><span class="pulso"></span>Encargado de Remuneraciones en Invermar · Puerto Montt</span>
+    <h1 class="titular">
+      <span class="ln"><i>Calculo la nómina</i></span>
+      <span class="ln"><i>y <em>construyo</em> el software.</i></span>
+    </h1>
+
+    <div class="bajo">
+      <div>
+        <p class="lead">
+          Quince años pagando sueldos en la industria salmonera, hoy a cargo de la nómina de
+          <b>1.900 personas</b>. Me cansé de pedir herramientas por correo y empecé a escribirlas:
+          automatizaciones que hoy usa el área todos los meses.
         </p>
-        <div class="hero-actions">
-          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-          <a href="assets/cv/cv-ramon-osorio.pdf" download class="btn btn-ghost">Descargar CV ↓</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat"><span class="stat-num">15+</span><span class="stat-label">años en RR.HH. &amp; nómina</span></div>
-          <div class="stat"><span class="stat-num">1.900</span><span class="stat-label">personas en dotación gestionada</span></div>
-          <div class="stat"><span class="stat-num">2°</span><span class="stat-label">año Ing. en Informática</span></div>
+        <div class="acciones">
+          <a class="b1" href="#trabajo">Ver lo que he construido</a>
+          <a class="b2" href="mailto:rosoriolleucun@gmail.com">Escríbeme</a>
         </div>
       </div>
-
-      <div class="hero-terminal" aria-hidden="false">
-        <div class="terminal-window">
-          <div class="terminal-bar">
-            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
-            <span class="terminal-title">ramon@invermar — zsh</span>
-          </div>
-          <pre class="terminal-body" id="terminalBody" aria-live="polite"></pre>
-        </div>
+      <div class="retrato">
+        <img src="assets/img/ramon-osorio.jpg" alt="Ramón Osorio">
+        <span class="sello">RR.HH. + código</span>
       </div>
     </div>
-  </section>
 
-  <!-- SOBRE MI -->
-  <section class="section" id="sobre-mi">
-    <div class="section-inner">
-      <p class="eyebrow">// 01 — sobre-mí</p>
-      <h2 class="section-title">De la nómina al código</h2>
+    <div class="cifras">
+      <div class="c"><b data-n="15" data-suf="+">0</b><small>años en remuneraciones</small></div>
+      <div class="c"><b data-n="1900" data-sep="1">0</b><small>personas en la dotación</small></div>
+      <div class="c"><b data-n="4" data-suf="">0</b><small>empresas del holding</small></div>
+      <div class="c"><b data-n="12" data-suf="">0</b><small>herramientas propias en uso</small></div>
+    </div>
+  </div>
+</section>
 
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            Llevo más de 15 años calculando liquidaciones, finiquitos y cotizaciones previsionales en la
-            industria salmonera y la construcción. En 2023 empecé a automatizar mi propio trabajo con
-            Google Apps Script — primero para dejar de copiar y pegar entre Excel y BUK — y ese primer
-            script terminó por convertirse en una curiosidad genuina por programar.
-          </p>
-          <p>
-            Hoy curso segundo año de Ingeniería en Informática en DUOC UC, mientras sigo a cargo de las
-            remuneraciones de una dotación de casi 1.900 personas en Invermar S.A. No vengo del mundo del
-            desarrollo de software: vengo de la nómina. Y eso es justamente lo que le da sentido a lo que
-            construyo — cada automatización nace de un problema real de RR.HH., no de un ejercicio de práctica.
-          </p>
-        </div>
-
-        <div class="about-path reveal">
-          <p class="path-label">Ruta de aprendizaje</p>
-          <ol class="path-list">
-            <li>
-              <span class="path-tag">Apps Script</span>
-              <p>Automaticé mi primer proceso: notificaciones de vacaciones vía webhooks de BUK.</p>
-            </li>
-            <li>
-              <span class="path-tag">Python</span>
-              <p>pandas, Selenium y automatización de documentos para RR.HH.</p>
-            </li>
-            <li>
-              <span class="path-tag">SQL / PL-SQL</span>
-              <p>Oracle, cursores y bloques anónimos en Bases de Datos Aplicada.</p>
-            </li>
-            <li>
-              <span class="path-tag">Java &amp; Spring Boot</span>
-              <p>Microservicios, en curso en proyectos de DUOC.</p>
-            </li>
-            <li>
-              <span class="path-tag">IA aplicada</span>
-              <p>LangChain y modelos GPT para un chatbot interno de RR.HH.</p>
-            </li>
-          </ol>
-        </div>
+<section class="sec" id="oficio">
+  <div class="w">
+    <div class="cab">
+      <p class="rot">Perfil</p>
+      <div>
+        <h2>Vengo de la nómina, no del software.</h2>
+        <p style="margin-top:16px">Por eso cada herramienta resuelve un problema que sufrí yo primero.</p>
       </div>
     </div>
-  </section>
-
-  <!-- PROYECTOS -->
-  <section class="section section-alt" id="proyectos">
-    <div class="section-inner">
-      <p class="eyebrow">// 02 — proyectos</p>
-      <h2 class="section-title">Proyectos destacados</h2>
-      <p class="section-sub">Herramientas construidas para resolver problemas reales, en el trabajo y en la sala de clases.</p>
-
-      <h3 class="subsection-title">En Invermar</h3>
-      <div class="project-grid">
-
-        <article class="project-card reveal">
-          <h3>Gestión de Documentos BUK</h3>
-          <p>Web app sobre Google Apps Script para automatizar la carga masiva de documentos a BUK: por
-             carpeta de Drive, por RUT/OCR o por cargo. Incluye autenticación propia por código OTP al
-             correo, panel de análisis de firmas con línea de tiempo, notificaciones y panel de administración
-             de usuarios por empresa.</p>
-          <div class="tags">
-            <span>Google Apps Script</span><span>BUK API</span><span>OTP Auth</span><span>Dashboard</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>SistemaInforme</h3>
-          <p>Sistema completo de informes de RR.HH. sobre BUK: saldo y uso de vacaciones, sistema de costos
-             y un dashboard propio. Envío automático de correos por lotes, con recuperación ante timeouts
-             y resumen ejecutivo mensual.</p>
-          <div class="tags">
-            <span>Google Apps Script</span><span>BUK API</span><span>Dashboard</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>Comprobante de Cálculo de Finiquito</h3>
-          <p>Simulador web de finiquitos que replica el cálculo oficial de BUK: motor de indemnizaciones
-             validado contra decenas de casos reales, generación automática de PDF con la identidad visual
-             de Invermar, y búsqueda de empleados por lotes.</p>
-          <div class="tags">
-            <span>Apps Script</span><span>Legislación laboral</span><span>Generación de PDF</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>Planificador de turnos</h3>
-          <p>Simulador de turnos rotativos por grupos de trabajadores, con ciclos configurables (4x3, 5x2,
-             6x1), edición por arrastrar y soltar, y exportación a Excel.</p>
-          <div class="tags">
-            <span>JavaScript</span><span>React</span><span>Trabajo en equipo</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>Bot de Previred</h3>
-          <p>Automatización en Python con Selenium para el portal de Previred, empaquetada también como
-             extensión de Chrome para uso diario del equipo de RR.HH.</p>
-          <div class="tags">
-            <span>Python</span><span>Selenium</span><span>Chrome Extension</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>Extractor de comprobantes Santander</h3>
-          <p>Extensión de Chrome que descarga automáticamente comprobantes de pago desde Santander Office
-             Banking, mediante ingeniería inversa de su interfaz construida en Knockout.js.</p>
-          <div class="tags">
-            <span>JavaScript</span><span>Chrome Extension</span><span>Knockout.js</span>
-          </div>
-        </article>
-
+    <div class="relato">
+      <div>
+        <p>
+          Empecé en 2009 como asistente de RR.HH. en una mitilicultora de Calbuco y terminé liderando
+          el proceso de remuneraciones de <strong>cuatro empresas del grupo Invermar</strong>. En el
+          camino aprendí que este trabajo casi nunca es calcular: es mover datos entre sistemas que no
+          se hablan, sin equivocarse y con plazo legal encima.
+        </p>
+        <p>
+          En 2023 escribí un Apps Script para dejar de copiar y pegar entre Excel y BUK. Ese script se
+          convirtió en una carrera: hoy curso <strong>segundo año de Ingeniería en Informática</strong>
+          mientras sigo a cargo de la nómina.
+        </p>
       </div>
-
-      <h3 class="subsection-title subsection-title-spaced">Proyectos independientes</h3>
-      <div class="project-grid">
-
-        <article class="project-card reveal">
-          <h3>PlanAura (MiPlan)</h3>
-          <p>App de gestión de tareas tipo Asana/Trello pensada para organizar trabajo entre distintas
-             empresas y departamentos: tablero Kanban con arrastrar y soltar, clasificación automática de
-             correos importados desde Gmail, y dashboard de productividad.</p>
-          <div class="tags">
-            <span>React</span><span>Node.js</span><span>Prisma</span><span>Gmail API</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>QR Memorial (PlacasQR)</h3>
-          <p>Plataforma de memoriales digitales con código QR, para personas y mascotas: páginas web
-             permanentes con galería de fotos, libro de visitas moderado, árbol genealógico y planes
-             diferenciados. Incluye panel de administración y panel familiar.</p>
-          <div class="tags">
-            <span>Next.js</span><span>React</span><span>Prisma</span><span>TypeScript</span>
-          </div>
-        </article>
-
-      </div>
-
-      <h3 class="subsection-title subsection-title-spaced">Proyectos DUOC</h3>
-      <div class="project-grid">
-
-        <article class="project-card reveal">
-          <h3>AppReparto</h3>
-          <p>Aplicación de gestión de despachos desarrollada en equipo, incluyendo el Documento de
-             Arquitectura de Software (DAS) y la presentación final del proyecto.</p>
-          <div class="tags">
-            <span>Trabajo en equipo</span><span>Arquitectura de software</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>ZetaKai</h3>
-          <p>Sistema web de RR.HH. desarrollado en equipo: asistencia con geolocalización, turnos,
-             cálculo de remuneraciones, licencias médicas, capacitaciones y firma digital de documentos.
-             Mi rol fue el desarrollo backend.</p>
-          <div class="tags">
-            <span>NestJS</span><span>Next.js</span><span>PostgreSQL</span><span>Trabajo en equipo</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>Asistente de RR.HH. con IA</h3>
-          <p>Chatbot construido con LangChain y modelos GPT-4o-mini para responder preguntas frecuentes de
-             remuneraciones y RR.HH., inspirado en procesos reales de Invermar.</p>
-          <div class="tags">
-            <span>LangChain</span><span>GPT-4o-mini</span><span>Python</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>MusselApp</h3>
-          <p>App Android para el muestreo de cholgas en centros de cultivo (caso AquaSample · ALDEMAR SpA),
-             desarrollada en equipo. Funciona sin señal gracias a una base local Room y sincroniza las muestras
-             con Firebase Firestore, donde el supervisor las revisa desde un portal web. Incluye conteo
-             automático de conchas sobre la foto con un modelo de visión que corre en el propio teléfono
-             (RF-DETR Nano exportado a TFLite INT8, bajo un segundo en un Galaxy A33).</p>
-          <p>El modelo lo entrenamos nosotros: armamos el dataset fotografiando bandejas reales bajo un
-             protocolo propio —cuadrado de referencia de 40 mm para obtener la escala en mm/píxel, fondo mate
-             e iluminación lateral—, pre-etiquetamos con un modelo base y corregimos concha por concha en
-             Label Studio. Cada versión se publica con sus métricas medidas en un set de prueba: la v2 llegó a
-             6 % de error en el conteo. Por eso el resultado se muestra como <em>experimental</em> y el operario
-             siempre corrige antes de guardar. Probada en terreno con un equipo de Camanchaca.</p>
-          <div class="tags">
-            <span>Kotlin</span><span>Android</span><span>MVVM</span><span>Room</span><span>Firebase</span>
-            <span>Visión por computador</span><span>TensorFlow Lite</span><span>Label Studio</span>
-            <span>Trabajo en equipo</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <h3>AquaChile — Evaluaciones Psicolaborales</h3>
-          <p>MVP web en vinculación con el área de Reclutamiento y Selección de AquaChile, desarrollado en
-             equipo. Digitaliza el proceso completo: la persona postula en el portal <em>Trabaja con nosotros</em>,
-             el analista deriva a evaluación, la psicóloga gestiona la solicitud en un Planner por etapas y el
-             sistema genera el informe psicolaboral en PDF. Suma agendamiento de entrevistas con Google
-             Calendar/Meet, permisos por rol y ayudas de IA que contrastan el CV con los requisitos del cargo.</p>
-          <p>Incluye <strong>Marea</strong>, un agente de reclutamiento que vive en una barra flotante (Ctrl K) dentro
-             de la app: entiende los pedidos en lenguaje natural con Gemini —y sigue funcionando con un intérprete
-             de palabras clave si no hay clave o se agota el tope de gasto—, pero no improvisa. Cada intención ejecuta
-             una herramienta determinista con sus propios permisos por rol, y solo escribe en la base cuando la persona
-             pulsa «Confirmar»: agenda entrevistas respetando los bloques horarios, resume el día y busca perfiles en una
-             base de conocimiento que nunca guarda datos sensibles ni notas clínicas.
-             Prototipo académico con datos ficticios.
-             <a class="project-link" href="https://jesuscardenas-jacv1.github.io/Proyecto-AquaChile/" target="_blank" rel="noopener">Ver la aplicación →</a></p>
-          <div class="tags">
-            <span>React</span><span>Express</span><span>SQLite</span><span>Azure</span><span>Claude API</span>
-            <span>Vitest</span><span>Trabajo en equipo</span>
-          </div>
-        </article>
-
+      <div>
+        <ol class="pasos">
+          <li><b>Apps Script</b><span>Mi primer proceso automatizado: avisos de vacaciones con webhooks de BUK.</span></li>
+          <li><b>Python</b><span>pandas y Selenium para los portales que no tienen API.</span></li>
+          <li><b>SQL · PL/SQL</b><span>Oracle, cursores y bloques anónimos.</span></li>
+          <li><b>Java · Spring Boot</b><span>Microservicios, en curso en DUOC.</span></li>
+          <li><b>IA aplicada</b><span>LangChain, Gemini y visión por computador dentro de herramientas reales.</span></li>
+        </ol>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- STACK -->
-  <section class="section" id="stack">
-    <div class="section-inner">
-      <p class="eyebrow">// 03 — stack técnico</p>
-      <h2 class="section-title">Especialización técnica</h2>
-      <p class="section-sub">Un stack construido de a poco, siempre anclado a un problema real de RR.HH.</p>
-
-      <div class="stack-grid">
-        <div class="stack-group reveal">
-          <h3>Automatización RR.HH.</h3>
-          <div class="chip-row">
-            <span class="chip">Google Apps Script</span><span class="chip">BukScript</span>
-            <span class="chip">BUK API</span><span class="chip">Webhooks</span>
-          </div>
-        </div>
-        <div class="stack-group reveal">
-          <h3>Lenguajes</h3>
-          <div class="chip-row">
-            <span class="chip">Python</span><span class="chip">Java</span>
-            <span class="chip">SQL / PL-SQL</span><span class="chip">JavaScript / TypeScript</span>
-          </div>
-        </div>
-        <div class="stack-group reveal">
-          <h3>Frontend &amp; Backend</h3>
-          <div class="chip-row">
-            <span class="chip">React</span><span class="chip">Next.js</span>
-            <span class="chip">Node.js</span><span class="chip">Spring Boot</span><span class="chip">Prisma</span>
-          </div>
-        </div>
-        <div class="stack-group reveal">
-          <h3>Datos &amp; IA</h3>
-          <div class="chip-row">
-            <span class="chip">Oracle</span><span class="chip">pandas</span><span class="chip">LangChain</span>
-          </div>
-        </div>
-        <div class="stack-group reveal">
-          <h3>Herramientas</h3>
-          <div class="chip-row">
-            <span class="chip">Git &amp; GitHub</span><span class="chip">VS Code</span>
-            <span class="chip">Docker</span><span class="chip">Selenium</span>
-          </div>
-        </div>
-        <div class="stack-group reveal">
-          <h3>Dominio RR.HH.</h3>
-          <div class="chip-row">
-            <span class="chip">Legislación laboral chilena</span><span class="chip">Finiquitos</span>
-            <span class="chip">Previred</span><span class="chip">Remuneración variable</span>
-          </div>
-        </div>
+<section class="night" id="trabajo">
+  <div class="w">
+    <div class="cab">
+      <p class="rot">Proyectos</p>
+      <div>
+        <h2>Doce herramientas, un mismo origen.</h2>
+        <p style="margin-top:16px">Todas salieron de algo que estaba pasando de verdad: en la oficina o en la sala de clases.</p>
       </div>
     </div>
-  </section>
 
-  <!-- EXPERIENCIA -->
-  <section class="section section-alt" id="experiencia">
-    <div class="section-inner">
-      <p class="eyebrow">// 04 — experiencia</p>
-      <h2 class="section-title">Experiencia profesional</h2>
-      <p class="section-sub">15+ años en remuneraciones y RR.HH., de la mitilicultura a la salmonicultura.</p>
+    <div class="grupo">
+      <h3>En Invermar · en producción</h3>
 
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-head">
-            <h3>Encargado de Remuneraciones</h3>
-            <span class="timeline-date">Mar 2023 — Presente</span>
-          </div>
-          <p class="timeline-company">Invermar S.A. · Puerto Montt, Chile</p>
-          <p>Gestión de remuneraciones para una dotación de hasta 1.900 personas en cuatro filiales del
-             grupo (La Portada, La Península, Astilleros Calbuco). Desarrollo de herramientas propias de
-             automatización sobre la plataforma BUK.</p>
-        </div>
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Gestión de Documentos BUK</h4><span class="meta">Apps Script<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Carga masiva de documentos a BUK por carpeta de Drive, por RUT con OCR o por cargo. Trae autenticación por código al correo, panel de firmas con línea de tiempo y administración de usuarios por empresa.</p>
+          <div class="chips"><span>Apps Script</span><span>BUK API</span><span>OTP</span><span>OCR</span></div>
+        </div></div></div>
+      </article>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-head">
-            <h3>Encargado de Remuneraciones</h3>
-            <span class="timeline-date">2014 — 2022</span>
-          </div>
-          <p class="timeline-company">Constructora Lahuen S.A.</p>
-          <p>Remuneraciones para una dotación de entre 200 y 900 personas: finiquitos, declaraciones
-             Previred, formularios F30 y F30-1, sobre los ERP Unysoft, Pronexo e Iconstruye.</p>
-        </div>
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>SistemaInforme</h4><span class="meta">Apps Script<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Informes de RR.HH. sobre BUK: saldo y uso de vacaciones, costos y un panel propio. Envía correos por lotes y se recupera solo cuando el servicio corta por tiempo de espera.</p>
+          <div class="chips"><span>Apps Script</span><span>BUK API</span><span>Lotes</span></div>
+        </div></div></div>
+      </article>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-head">
-            <h3>Asistente de Recursos Humanos</h3>
-            <span class="timeline-date">2009 — 2014</span>
-          </div>
-          <p class="timeline-company">Salmones Aucar Ltda.</p>
-          <p>Empresa mitilicultora. Sistema de asistencia Sarcan, reclutamiento (dotación peak de 450
-             personas) y apoyo en control de producción.</p>
-        </div>
-      </div>
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Comprobante de finiquito</h4><span class="meta">Cálculo legal<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Simulador que replica el cálculo oficial de BUK. El motor de indemnizaciones está validado contra decenas de casos reales y genera el PDF con la identidad visual de la empresa.</p>
+          <div class="chips"><span>Apps Script</span><span>Legislación laboral</span><span>PDF</span></div>
+        </div></div></div>
+      </article>
 
-      <div class="cv-callout reveal">
-        <div class="cv-callout-text">
-          <h3>¿Prefieres verlo en un documento?</h3>
-          <p>Descarga el CV completo con mi experiencia en remuneraciones, proyectos de automatización y formación.</p>
-        </div>
-        <a href="assets/cv/cv-ramon-osorio.pdf" download class="btn btn-primary">Descargar CV (PDF) ↓</a>
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Planificador de turnos</h4><span class="meta">React<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Simulador de turnos rotativos por grupo, con ciclos 4x3, 5x2 y 6x1, edición arrastrando y exportación a Excel.</p>
+          <div class="chips"><span>JavaScript</span><span>React</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Bot de Previred</h4><span class="meta">Python<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Automatiza el portal de Previred con Selenium, empaquetado como extensión de Chrome para que el equipo lo use sin instalar nada.</p>
+          <div class="chips"><span>Python</span><span>Selenium</span><span>Chrome</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Extractor Santander</h4><span class="meta">Ingeniería inversa<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Descarga los comprobantes de pago desde Office Banking, después de hacer ingeniería inversa de su interfaz construida en Knockout.js.</p>
+          <div class="chips"><span>JavaScript</span><span>Chrome</span><span>Knockout.js</span></div>
+        </div></div></div>
+      </article>
+    </div>
+
+    <div class="grupo">
+      <h3>DUOC UC · en equipo</h3>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>MusselApp</h4><span class="meta">Kotlin · ML<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>App Android para muestrear cholgas en centros de cultivo. Funciona sin señal con una base local y sincroniza con Firestore, donde el supervisor revisa desde un portal web. Cuenta las conchas sobre la foto con un modelo que <em>entrenamos nosotros</em>: dataset propio con cuadrado de referencia de 40 mm para la escala, corrección concha por concha en Label Studio y métricas por versión — la v2 llegó a 6 % de error. Se muestra como experimental: el operario corrige antes de guardar. Probada en terreno con Camanchaca.</p>
+          <div class="chips"><span>Kotlin</span><span>Room</span><span>Firebase</span><span>TensorFlow Lite</span><span>Label Studio</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>AquaChile · Evaluaciones psicolaborales</h4><span class="meta">React · Agente<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Desde que alguien postula hasta que se envía su informe: bandeja del analista, planner por etapas de la psicóloga, informe en PDF y entrevistas agendadas en Calendar. Incluye a <em>Marea</em>, un agente que interpreta pedidos en lenguaje natural pero ejecuta herramientas deterministas con permisos por rol, y solo escribe cuando la persona confirma.
+          <a class="ver" href="https://jesuscardenas-jacv1.github.io/Proyecto-AquaChile/" target="_blank" rel="noopener">Abrir la aplicación</a></p>
+          <div class="chips"><span>React</span><span>Express</span><span>SQLite</span><span>Azure</span><span>Gemini</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>ZetaKai</h4><span class="meta">NestJS<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Sistema web de RR.HH. con asistencia por geolocalización, turnos, remuneraciones y firma digital de documentos. Hice el backend.</p>
+          <div class="chips"><span>NestJS</span><span>Next.js</span><span>PostgreSQL</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>Asistente de RR.HH. con IA</h4><span class="meta">LangChain<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Chatbot con LangChain para responder las preguntas de remuneraciones que llegan todos los meses, inspirado en los procesos reales de Invermar.</p>
+          <div class="chips"><span>LangChain</span><span>Python</span></div>
+        </div></div></div>
+      </article>
+    </div>
+
+    <div class="grupo">
+      <h3>Por mi cuenta</h3>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>PlanAura</h4><span class="meta">Next.js<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Gestor de tareas entre empresas y departamentos: tablero Kanban, clasificación automática de los correos que llegan desde Gmail y panel de productividad.</p>
+          <div class="chips"><span>React</span><span>Node.js</span><span>Prisma</span><span>Gmail API</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="fila">
+        <button type="button" aria-expanded="false"><h4>QR Memorial</h4><span class="meta">Next.js<span class="mas"></span></span></button>
+        <div class="detalle"><div><div class="in">
+          <p>Memoriales digitales con código QR para personas y mascotas: página permanente, galería, libro de visitas moderado y árbol genealógico.</p>
+          <div class="chips"><span>Next.js</span><span>Prisma</span><span>TypeScript</span></div>
+        </div></div></div>
+      </article>
+    </div>
+
+    <div class="cinta" aria-hidden="true">
+      <div class="pista" id="pista">
+        <span>Google Apps Script</span><span>BUK API</span><span>Python</span><span>Kotlin</span><span>React</span>
+        <span>Next.js</span><span>Spring Boot</span><span>PL/SQL</span><span>TensorFlow Lite</span><span>Docker</span>
+        <span>LangChain</span><span>Selenium</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FORMACION -->
-  <section class="section" id="formacion">
-    <div class="section-inner">
-      <p class="eyebrow">// 05 — formación</p>
-      <h2 class="section-title">Formación</h2>
-
-      <div class="edu-grid">
-        <div class="edu-card reveal">
-          <span class="edu-status">En curso — 2° año</span>
-          <h3>Ingeniería en Informática</h3>
-          <p>DUOC UC, Puerto Montt</p>
-        </div>
-        <div class="edu-card reveal">
-          <span class="edu-status">2014 — 2017</span>
-          <h3>Ingeniero de Ejecución en Administración de Empresas</h3>
-          <p>Mención Recursos Humanos · AIEP</p>
-        </div>
-      </div>
+<section class="sec" id="ruta">
+  <div class="w">
+    <div class="cab">
+      <p class="rot">Trayectoria</p>
+      <div><h2>Quince años pagando sueldos a tiempo.</h2></div>
     </div>
-  </section>
 
-  <!-- CONTACTO -->
-  <section class="section section-alt" id="contacto">
-    <div class="section-inner">
-      <p class="eyebrow">// 06 — contacto</p>
-      <h2 class="section-title">Conversemos</h2>
-      <p class="section-sub">Abierto a compartir lo que he construido y a seguir aprendiendo.</p>
-
-      <div class="contact-grid">
-        <a class="contact-card reveal" href="mailto:rosoriolleucun@gmail.com">
-          <span class="contact-label">Email</span>
-          <span class="contact-value">rosoriolleucun@gmail.com</span>
-        </a>
-        <a class="contact-card reveal" href="https://wa.me/56951242673" target="_blank" rel="noopener">
-          <span class="contact-label">WhatsApp</span>
-          <span class="contact-value">+56 9 5124 2673</span>
-        </a>
-        <a class="contact-card reveal" href="https://github.com/KanninoX" target="_blank" rel="noopener">
-          <span class="contact-label">GitHub</span>
-          <span class="contact-value">github.com/KanninoX</span>
-        </a>
-        <div class="contact-card reveal">
-          <span class="contact-label">Ubicación</span>
-          <span class="contact-value">Puerto Montt, Chile</span>
-        </div>
-      </div>
+    <div class="hito">
+      <div><time>Mar 2023 — hoy</time><p class="emp">Invermar S.A. · Puerto Montt</p></div>
+      <div><h3>Encargado de Remuneraciones</h3>
+        <p class="r">Nómina de hasta 1.900 personas en cuatro filiales del grupo, incluidas La Portada, La Península y Astilleros Calbuco. En paralelo construyo las herramientas de automatización que usa el área sobre BUK.</p></div>
     </div>
-  </section>
+    <div class="hito">
+      <div><time>2014 — 2022</time><p class="emp">Constructora Lahuen S.A.</p></div>
+      <div><h3>Encargado de Remuneraciones</h3>
+        <p class="r">Dotación de entre 200 y 900 personas: finiquitos, declaraciones de Previred y formularios F30 y F30-1 sobre Unysoft, Pronexo e Iconstruye.</p></div>
+    </div>
+    <div class="hito">
+      <div><time>2009 — 2014</time><p class="emp">Salmones Aucar Ltda.</p></div>
+      <div><h3>Asistente de Recursos Humanos</h3>
+        <p class="r">Mitilicultora. Control de asistencia con Sarcan, reclutamiento con dotación peak de 450 personas y apoyo en control de producción.</p></div>
+    </div>
+    <div class="hito">
+      <div><time>Formación</time><p class="emp">DUOC UC · AIEP</p></div>
+      <div><h3>Ingeniería en Informática · 2.º año en curso</h3>
+        <p class="r">Antes: Ingeniero de Ejecución en Administración de Empresas, mención Recursos Humanos (AIEP, 2014–2017).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cierre" id="contacto">
+  <div class="w">
+    <h2>¿Tienes un proceso de RR.HH. que todavía se hace a mano?</h2>
+    <div class="vias">
+      <div class="via"><small>Correo</small><a href="mailto:rosoriolleucun@gmail.com">rosoriolleucun@gmail.com</a></div>
+      <div class="via"><small>GitHub</small><a href="https://github.com/KanninoX" target="_blank" rel="noopener">github.com/KanninoX</a></div>
+      <div class="via"><small>Currículum</small><a href="assets/cv/cv-ramon-osorio.pdf" download>Descargar el CV</a></div>
+    </div>
+    <div class="pie"><span>Ramón Osorio · Puerto Montt, Chile</span><span>Remuneraciones y desarrollo</span></div>
+  </div>
+</section>
 
 </main>
-
-<footer class="footer">
-  <p>© <span id="year"></span> Ramón Osorio — construido a mano, línea a línea.</p>
-</footer>
 
 <script src="js/script.js"></script>
 </body>

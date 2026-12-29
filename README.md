@@ -16,9 +16,9 @@ psicolaborales de AquaChile.
 docs/                     ← lo que publica GitHub Pages
 ├── index.html            página única del portafolio
 ├── css/styles.css        estilos
-├── js/script.js          navegación, menú móvil y animaciones al hacer scroll
+├── js/script.js          barra, contadores, fichas de proyecto y sección activa
 ├── assets/img/           foto
-├── assets/cv/            CV en PDF descargable desde el sitio
+├── assets/cv/            CV en PDF descargable, con su HTML fuente para regenerarlo
 └── .nojekyll             evita que Pages procese el sitio con Jekyll
 ```
 

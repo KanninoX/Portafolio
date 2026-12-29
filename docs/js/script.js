@@ -1,104 +1,59 @@
-// Año en el footer
-document.getElementById('year').textContent = new Date().getFullYear();
+(function(){
+  var lento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Menú móvil
-const navToggle = document.getElementById('navToggle');
-const navLinks = document.getElementById('navLinks');
-navToggle.addEventListener('click', () => {
-  const isOpen = navLinks.classList.toggle('is-open');
-  navToggle.setAttribute('aria-expanded', isOpen);
-});
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('is-open');
-    navToggle.setAttribute('aria-expanded', 'false');
+  /* la barra cambia de piel sobre la banda oscura */
+  var bar = document.getElementById('bar'), noche = document.getElementById('trabajo');
+  function pintaBarra(){
+    bar.classList.toggle('sticky', scrollY > 8);
+    var r = noche.getBoundingClientRect(), h = bar.offsetHeight;
+    bar.classList.toggle('night', r.top <= h*0.6 && r.bottom >= h);
+  }
+  addEventListener('scroll', pintaBarra, {passive:true});
+  pintaBarra();
+
+  /* cifras */
+  function cuenta(el){
+    var fin = +el.dataset.n, suf = el.dataset.suf || '', sep = el.dataset.sep;
+    if (lento){ el.textContent = (sep ? fin.toLocaleString('es-CL') : fin) + suf; return; }
+    var t0 = null, dur = 1150;
+    requestAnimationFrame(function paso(t){
+      if (!t0) t0 = t;
+      var q = Math.min((t-t0)/dur, 1), e = 1 - Math.pow(1-q, 3), v = Math.round(fin*e);
+      el.textContent = (sep ? v.toLocaleString('es-CL') : v) + suf;
+      if (q < 1) requestAnimationFrame(paso);
+    });
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ cuenta(e.target); io.unobserve(e.target); } });
+  }, {threshold:.6});
+  document.querySelectorAll('.c b').forEach(function(b){ io.observe(b); });
+
+  /* filas de proyectos */
+  document.querySelectorAll('.fila button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.closest('.fila'), ab = f.hasAttribute('open');
+      if (ab){ f.removeAttribute('open'); b.setAttribute('aria-expanded','false'); }
+      else { f.setAttribute('open',''); b.setAttribute('aria-expanded','true'); }
+    });
   });
-});
 
-// Revelado al hacer scroll
-const revealEls = document.querySelectorAll('.reveal');
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* la cinta se duplica para correr sin salto */
+  var pista = document.getElementById('pista');
+  if (!lento && pista) pista.innerHTML += pista.innerHTML;
 
-if (prefersReducedMotion) {
-  revealEls.forEach(el => el.classList.add('is-visible'));
-} else if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  revealEls.forEach(el => observer.observe(el));
-} else {
-  revealEls.forEach(el => el.classList.add('is-visible'));
-}
-
-// Efecto de máquina de escribir en la terminal del hero
-const terminalLines = [
-  { prompt: '$ whoami', delay: 30 },
-  { prompt: '> Ramón Osorio — Encargado de Remuneraciones @ Invermar S.A.', delay: 12 },
-  { prompt: '$ cat trayectoria.log', delay: 30 },
-  { prompt: '> 15+ años en nómina y RR.HH. · industria salmonera y construcción', delay: 12 },
-  { prompt: '$ ./aprender-a-programar.sh --stack=AppsScript,Python,SQL,Java', delay: 18 },
-  { prompt: '> Automatizando lo que antes se hacía a mano, una línea a la vez.', delay: 12 },
-];
-
-const terminalBody = document.getElementById('terminalBody');
-
-function typeTerminal() {
-  if (prefersReducedMotion) {
-    terminalBody.textContent = terminalLines.map(l => l.prompt).join('\n') + '\n$ _';
-    return;
-  }
-
-  let lineIndex = 0;
-  let charIndex = 0;
-  let output = '';
-
-  function typeChar() {
-    if (lineIndex >= terminalLines.length) {
-      terminalBody.textContent = output + '\n$ ';
-      blinkCursor();
-      return;
+  /* menú activo */
+  var links = [].slice.call(document.querySelectorAll('.menu a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var activo = -1;
+  function marca(){
+    var linea = innerHeight * 0.35, k = -1;
+    for (var j = 0; j < secs.length; j++){
+      if (secs[j] && secs[j].getBoundingClientRect().top <= linea) k = j;
     }
-    const line = terminalLines[lineIndex];
-    if (charIndex === 0 && lineIndex > 0) output += '\n';
-
-    if (charIndex < line.prompt.length) {
-      output += line.prompt[charIndex];
-      terminalBody.textContent = output + '▌';
-      charIndex++;
-      setTimeout(typeChar, line.delay);
-    } else {
-      charIndex = 0;
-      lineIndex++;
-      setTimeout(typeChar, 220);
-    }
+    if (k === activo) return;
+    activo = k;
+    links.forEach(function(a,j){ a.setAttribute('aria-current', j === k ? 'true' : 'false'); });
   }
-  typeChar();
-}
-
-function blinkCursor() {
-  let visible = true;
-  setInterval(() => {
-    visible = !visible;
-    terminalBody.textContent = terminalBody.textContent.replace(/[▌ ]$/, '') + (visible ? '▌' : ' ');
-  }, 600);
-}
-
-// Inicia la animación cuando la terminal entra en pantalla
-if ('IntersectionObserver' in window) {
-  const termObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        typeTerminal();
-        termObserver.disconnect();
-      }
-    });
-  }, { threshold: 0.3 });
-  termObserver.observe(document.querySelector('.hero-terminal'));
-} else {
-  typeTerminal();
-}
+  addEventListener('scroll', marca, {passive:true});
+  marca();
+})();
