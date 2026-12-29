@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<title>Ramón Osorio Lleucun — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@page{ size:A4; margin:14mm 15mm 13mm; }
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:'Roboto',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  font-size:9.9pt;line-height:1.38;color:#1E2B33;-webkit-font-smoothing:antialiased;
+}
+h1{font-size:23pt;font-weight:700;margin:0 0 3pt;letter-spacing:-.4pt;color:#13222B}
+.cargo{font-size:11.2pt;font-weight:700;margin:0 0 3pt;color:#1E2B33}
+.roles{margin:0;color:#5A6B75;font-size:10pt}
+.datos{
+  margin:7pt 0 0;padding-top:6pt;border-top:1.6pt solid #2A4A59;
+  font-size:9.2pt;color:#36474F;
+}
+.datos span{white-space:nowrap}
+.datos i{font-style:normal;color:#A9B6BD;padding:0 7pt}
+
+h2{
+  font-size:9.6pt;font-weight:700;letter-spacing:1.9pt;color:#2A6076;
+  margin:12pt 0 4pt;padding-bottom:2.5pt;border-bottom:.8pt solid #D4DDE2;
+  text-transform:uppercase;
+}
+p{margin:0 0 5pt}
+.perfil{text-align:justify;margin-bottom:2pt}
+
+.job{margin-top:7.5pt;break-inside:avoid}
+.job-h{display:flex;justify-content:space-between;align-items:baseline;gap:12pt}
+.job-h b{font-size:10.9pt;font-weight:700;color:#13222B}
+.job-h time{font-size:9.2pt;color:#5A6B75;white-space:nowrap}
+.emp{font-size:9.7pt;margin:1pt 0 3pt}
+.emp b{font-weight:700}
+.emp span{color:#5A6B75}
+ul{margin:0;padding-left:13pt;list-style:none}
+li{position:relative;margin:0 0 2.2pt;padding-left:2pt}
+li::before{
+  content:"";position:absolute;left:-9pt;top:.52em;width:3pt;height:3pt;
+  border-radius:50%;background:#9FB3BD;
+}
+strong{font-weight:700;color:#13222B}
+
+.edu{display:flex;justify-content:space-between;align-items:baseline;gap:12pt;margin-top:6pt}
+.edu b{font-size:10.4pt}
+.edu em{font-style:italic;font-weight:400;color:#5A6B75}
+.edu time{font-size:9.2pt;color:#5A6B75;white-space:nowrap}
+.edu+.sub{color:#5A6B75;font-size:9.5pt;margin:0}
+
+table{width:100%;border-collapse:collapse;margin-top:4pt}
+td{vertical-align:top;padding:2.6pt 0}
+td.k{width:30%;font-weight:700;padding-right:12pt;font-size:9.8pt}
+td.v{color:#2B3A43;font-size:9.8pt}
+
+.proy{margin:0 0 4.2pt;break-inside:avoid}
+.proy b{font-weight:700;color:#13222B}
+.proy span.q{color:#5A6B75}
+.mas{color:#5A6B75;font-size:9.5pt;margin-top:6pt}
+.mas b{color:#2A6076}
+</style>
+</head>
+<body>
+
+<h1>Ramón Osorio Lleucun</h1>
+<p class="cargo">Ingeniero de Ejecución en Administración de Empresas, mención Recursos Humanos</p>
+<p class="roles">Encargado de Remuneraciones · Automatización de Procesos de RR.HH. con IA · Estudiante de Ingeniería en Informática</p>
+<p class="datos">
+  <span>Puerto Montt, Chile</span><i>|</i><span>+56 9 5124 2673</span><i>|</i><span>rosoriolleucun@gmail.com</span><i>|</i><span>github.com/KanninoX</span><i>|</i><span>kanninox.github.io/Portafolio</span>
+</p>
+
+<h2>Perfil profesional</h2>
+<p class="perfil">
+Ingeniero de Ejecución en Administración de Empresas, mención Recursos Humanos, con más de 15 años de
+experiencia en remuneraciones y gestión de personas en la industria acuícola (salmonicultura y mitilicultura)
+y en construcción. Lidero el proceso de remuneraciones de un grupo salmonero de cuatro empresas, con una
+dotación de hasta 1.900 trabajadores, y combino un sólido dominio de la legislación laboral chilena con
+desarrollo de software: diseño y construyo automatizaciones, integraciones por API y soluciones con
+inteligencia artificial que reducen trabajo manual y errores en los procesos de personas. Estudio Ingeniería en
+Informática en DUOC UC.
+</p>
+
+<h2>Experiencia laboral</h2>
+
+<div class="job">
+  <div class="job-h"><b>Encargado de Remuneraciones</b><time>Mar 2023 – Actualidad</time></div>
+  <p class="emp"><b>Invermar S.A.</b> <span>· Holding: Invermar, La Portada, La Península y Astilleros Calbuco · Puerto Montt</span></p>
+  <ul>
+    <li>Proceso de remuneraciones multiempresa para una dotación de hasta <strong>1.900 trabajadores</strong>: liquidaciones, bonos, horas extra, descuentos, anticipos y pagos masivos.</li>
+    <li>Cálculo y control de <strong>finiquitos e indemnizaciones</strong> (años de servicio, aviso previo, feriado proporcional y progresivo) con un calculador comparador desarrollado internamente.</li>
+    <li>Administración del HRIS <strong>BUK</strong>: fórmulas BukScript para bonos variables y por KPI, atributos personalizados, plantillas de documentos y correos, cargas masivas y API.</li>
+    <li>Automatizaciones con <strong>Google Apps Script y webhooks</strong>: notificaciones de vacaciones para las cuatro empresas y carga automática de documentos de nuevos ingresos.</li>
+    <li><strong>Bot de Previred</strong> (Python/Selenium) y extensiones Chrome para descarga masiva de comprobantes bancarios.</li>
+    <li>Informes de costos de remuneraciones, asistencia y ausentismo en <strong>Looker Studio</strong>; sistema de informes y dashboard sobre datos de BUK.</li>
+    <li><strong>Chatbot interno de RR.HH.</strong> con LangChain y modelos de IA; planificador de turnos con exportación a Excel.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-h"><b>Encargado de Remuneraciones</b><time>2014 – 2022</time></div>
+  <p class="emp"><b>Constructora Lahuen S.A.</b></p>
+  <ul>
+    <li>Remuneraciones para una dotación variable de <strong>200 a 900 personas</strong>, con pagos masivos de sueldos y anticipos desde múltiples obras.</li>
+    <li>Finiquitos, cuadraturas previsionales en Previred, centralización contable, provisión de vacaciones y certificados F30 y F30-1.</li>
+    <li>Informes gerenciales contables y de costo empresa por obra; estados de pago para el MOP.</li>
+    <li>Coordinación del personal administrativo de obra; contratación y traslado de personal.</li>
+    <li>Comparendos ante la Inspección del Trabajo; licencias médicas y gestiones con instituciones previsionales y bancos. ERP: Unysoft, Pronexo, iConstruye.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-h"><b>Asistente de Recursos Humanos</b><time>2009 – 2014</time></div>
+  <p class="emp"><b>Salmones Aucar Ltda.</b> <span>· Productora de mejillones (mitilicultura)</span></p>
+  <ul>
+    <li>Sistema biométrico de asistencia Sarcan: horas extra, ausentismo, creación de turnos y distribución de personal por línea de proceso.</li>
+    <li>Reclutamiento y contratación para una dotación de hasta <strong>450 personas</strong> en temporada alta.</li>
+    <li>Apoyo en remuneraciones (bonos, horas extra, descuentos, créditos de caja de compensación) y en Control de Producción (informes diarios, control estadístico, proveedores de materia prima, etiquetado).</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-h"><b>Digitador de frigorífico</b><time>2008 – 2009</time></div>
+  <p class="emp"><b>Mainstream Chile</b> <span>· Planta Prosal, Quemchi</span></p>
+  <ul>
+    <li>Recepción de producto terminado, cuadratura por turnos y control de despachos.</li>
+  </ul>
+</div>
+
+<h2>Formación académica</h2>
+<div class="edu"><b>Ingeniería en Informática <em>(en curso, 2.º año)</em></b><time>2025 – Actualidad</time></div>
+<p class="sub">DUOC UC, sede Puerto Montt</p>
+<div class="edu"><b>Ingeniero de Ejecución en Administración de Empresas, mención Recursos Humanos</b><time>2014 – 2017</time></div>
+<p class="sub">Instituto Profesional AIEP</p>
+<div class="edu"><b>Técnico de nivel medio en Contabilidad</b><time>2004 – 2007</time></div>
+<p class="sub">Liceo Politécnico de Castro</p>
+
+<h2>Habilidades</h2>
+<table>
+  <tr><td class="k">Remuneraciones y legislación laboral</td><td class="v">Código del Trabajo · Finiquitos e indemnizaciones · Feriado legal y progresivo · Previred · F30 / F30-1 · Impuesto único · Licencias médicas · Inspección del Trabajo</td></tr>
+  <tr><td class="k">Plataformas RR.HH. y ERP</td><td class="v">BUK · Unysoft · ADP Expert · Pronexo · iConstruye · Sarcan · IBM AS/400</td></tr>
+  <tr><td class="k">Programación</td><td class="v">Python (pandas, Selenium) · Google Apps Script · JavaScript · HTML / CSS · Java · Spring Boot · SQL · PL/SQL Oracle · Kotlin</td></tr>
+  <tr><td class="k">IA y automatización</td><td class="v">LangChain · Integración de modelos de IA · Visión por computador (TensorFlow Lite) · APIs REST · Webhooks · Make.com · Extensiones Chrome</td></tr>
+  <tr><td class="k">Datos y herramientas</td><td class="v">Power BI · Looker Studio · Excel / Google Sheets avanzado · Git · GitHub · VS Code · Docker</td></tr>
+</table>
+
+<h2>Proyectos de software</h2>
+
+<p class="proy"><b>MusselApp</b> <span class="q">(DUOC, en equipo)</span> — App Android para el registro y la trazabilidad de muestras de choritos en centros de cultivo. El operario registra en terreno, incluso sin señal, la muestra con foto, conteo y talla, y el supervisor la valida o corrige. Kotlin, Jetpack Compose, MVVM, Room, CameraX y ficha PDF. La versión 2 (MusselApp-Nube) suma sincronización con Firebase Firestore y un panel web para el supervisor, además de <strong>conteo automático de conchas con un modelo de visión entrenado por el equipo</strong>: dataset propio con cuadrado de referencia para la escala en mm, etiquetado en Label Studio y modelo RF-DETR exportado a TensorFlow Lite que corre en el teléfono en menos de un segundo (6 % de error de conteo en la versión 2). Presentado en terreno ante Camanchaca.</p>
+
+<p class="proy"><b>AquaChile · Evaluaciones Psicolaborales</b> <span class="q">(DUOC, en equipo)</span> — Plataforma web que digitaliza el proceso de reclutamiento y selección, desde la postulación hasta el informe psicolaboral: portal de postulación, flujo del analista, planner del psicólogo con informes PDF, dashboard y cuatro roles. Incluye <strong>Marea</strong>, un agente de reclutamiento que interpreta pedidos en lenguaje natural y ejecuta herramientas deterministas con permisos por rol, escribiendo en la base solo con confirmación del usuario. React, Node.js/Express, SQLite, asistencia de IA (Claude, Gemini, Azure AI Speech), Google Calendar/Drive y más de 800 pruebas automatizadas.</p>
+
+<p class="proy"><b>PlanAura</b> <span class="q">(independiente)</span> — App de gestión de tareas tipo Kanban con clasificación de correos de Gmail y dashboard de productividad.</p>
+
+<p class="proy"><b>QR Memorial</b> <span class="q">(independiente)</span> — Plataforma de memoriales digitales con códigos QR para personas y mascotas.</p>
+
+<p class="proy"><b>ZetaKai</b> <span class="q">(DUOC, equipo de 4)</span> — Sistema web de RR.HH.: asistencia, turnos, remuneraciones, licencias y capacitaciones. Rol: desarrollo backend.</p>
+
+<p class="proy"><b>AppReparto</b> <span class="q">(DUOC)</span> — Aplicación de gestión de repartos, proyecto grupal.</p>
+
+<p class="proy"><b>Microservicios con Spring Boot</b> <span class="q">(DUOC)</span> — Arquitectura de microservicios en Java.</p>
+
+<p class="mas">Más proyectos y detalle en <b>kanninox.github.io/Portafolio</b></p>
+
+<div style="break-inside:avoid"><h2 style="margin-top:11pt">Idiomas y adicional</h2>
+<p><strong>Español:</strong> nativo · <strong>Inglés:</strong> intermedio · <strong>Licencia de conducir:</strong> clase B</p></div>
+
+</body>
+</html>
