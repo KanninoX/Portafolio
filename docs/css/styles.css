@@ -229,6 +229,11 @@ a{ color:inherit; text-decoration:none; }
 .project-card:hover{ transform:translateY(-4px); box-shadow:0 20px 40px -20px rgba(0,0,0,0.18); }
 .project-card h3{ font-size:19px; margin-bottom:10px; }
 .project-card p{ font-size:14.5px; }
+.project-link{
+  color:var(--blue); font-weight:600; white-space:nowrap;
+  border-bottom:1px solid transparent; transition:border-color .18s ease;
+}
+.project-link:hover{ border-bottom-color:var(--blue); }
 
 .tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
 .tags span{
