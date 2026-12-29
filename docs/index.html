@@ -252,10 +252,17 @@
              desarrollada en equipo. Funciona sin señal gracias a una base local Room y sincroniza las muestras
              con Firebase Firestore, donde el supervisor las revisa desde un portal web. Incluye conteo
              automático de conchas sobre la foto con un modelo de visión que corre en el propio teléfono
-             (RF-DETR Nano INT8, bajo un segundo). Probada en terreno con un equipo de Camanchaca.</p>
+             (RF-DETR Nano exportado a TFLite INT8, bajo un segundo en un Galaxy A33).</p>
+          <p>El modelo lo entrenamos nosotros: armamos el dataset fotografiando bandejas reales bajo un
+             protocolo propio —cuadrado de referencia de 40 mm para obtener la escala en mm/píxel, fondo mate
+             e iluminación lateral—, pre-etiquetamos con un modelo base y corregimos concha por concha en
+             Label Studio. Cada versión se publica con sus métricas medidas en un set de prueba: la v2 llegó a
+             6 % de error en el conteo. Por eso el resultado se muestra como <em>experimental</em> y el operario
+             siempre corrige antes de guardar. Probada en terreno con un equipo de Camanchaca.</p>
           <div class="tags">
             <span>Kotlin</span><span>Android</span><span>MVVM</span><span>Room</span><span>Firebase</span>
-            <span>Visión por computador</span><span>Trabajo en equipo</span>
+            <span>Visión por computador</span><span>TensorFlow Lite</span><span>Label Studio</span>
+            <span>Trabajo en equipo</span>
           </div>
         </article>
 
@@ -265,7 +272,13 @@
              equipo. Digitaliza el proceso completo: la persona postula en el portal <em>Trabaja con nosotros</em>,
              el analista deriva a evaluación, la psicóloga gestiona la solicitud en un Planner por etapas y el
              sistema genera el informe psicolaboral en PDF. Suma agendamiento de entrevistas con Google
-             Calendar/Meet, permisos por rol y ayudas de IA que contrastan el CV con los requisitos del cargo.
+             Calendar/Meet, permisos por rol y ayudas de IA que contrastan el CV con los requisitos del cargo.</p>
+          <p>Incluye <strong>Marea</strong>, un agente de reclutamiento que vive en una barra flotante (Ctrl K) dentro
+             de la app: entiende los pedidos en lenguaje natural con Gemini —y sigue funcionando con un intérprete
+             de palabras clave si no hay clave o se agota el tope de gasto—, pero no improvisa. Cada intención ejecuta
+             una herramienta determinista con sus propios permisos por rol, y solo escribe en la base cuando la persona
+             pulsa «Confirmar»: agenda entrevistas respetando los bloques horarios, resume el día y busca perfiles en una
+             base de conocimiento que nunca guarda datos sensibles ni notas clínicas.
              Prototipo académico con datos ficticios.
              <a class="project-link" href="https://jesuscardenas-jacv1.github.io/Proyecto-AquaChile/" target="_blank" rel="noopener">Ver la aplicación →</a></p>
           <div class="tags">
